@@ -1,0 +1,28 @@
+# Виртуальные окружения Python
+.venv/
+venv/
+env/
+
+# Кэш Python и служебные файлы
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Контрольные точки Jupyter
+.ipynb_checkpoints/
+
+# Локальные настройки и переменные окружения
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# Служебные файлы macOS
+.DS_Store
+
+# Результаты повторных и пробных запусков demo.py
+**/reproduced/
+**/preview/
